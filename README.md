@@ -72,7 +72,7 @@ https://raw.githubusercontent.com/A2722629488/shadowrocket-modules/main/wechat-m
 
 ## Ins 下载快捷指令
 
-见 `ins-download-shortcut.md`。
+见 `ins-download-shortcut.md`。注意 2026-12-30 真机测试未通过，分享短链页面未露出视频地址，待换抓法。
 
 ### 能做的
 
