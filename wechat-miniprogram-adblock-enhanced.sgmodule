@@ -1,0 +1,94 @@
+#!name=微信小程序广告过滤增强版
+#!desc=原版路径规则移植小火箭语法 已剔除银行保险支付域名 无脚本 需开HTTPS解密并信任证书 只做静态检查 未在手机实测
+#!category=去广告
+#!author=Alice 基于 nuvora-f44c84 原版裁剪
+#!version=1.0.0
+
+[Rule]
+DOMAIN,wxsnsdy.wxs.qq.com,REJECT
+DOMAIN,wxsmsdy.video.qq.com,REJECT
+DOMAIN,wxsnsdythumb.wxs.qq.com,REJECT
+DOMAIN,ads-shopping.shouqianba.com,REJECT
+DOMAIN,ad.maoyan.com,REJECT
+DOMAIN,e.jparking.cn,REJECT
+DOMAIN,dsp.fcbox.com,REJECT
+DOMAIN,ads.ishansong.com,REJECT
+DOMAIN,ad.xiaotucc.com,REJECT
+DOMAIN,aag.enmonster.com,REJECT
+
+[URL Rewrite]
+(?i)^https://webapi\.qmai\.cn/web/cmk-center/marketing/canvas/advert-reach - reject
+(?i)^https://flow\.dmall\.com/app/home/pops - reject
+(?i)^https://api\.yonghuivip\.com/api/fp/homepage/pop - reject
+(?i)^https://activity\.yonghuivip\.com/api/(?:app/fp/homepage/pop|/web/shensuan/ad) - reject
+(?i)^https://sauron-report\.yonghuivip\.com/collect - reject
+(?i)^https://ump\.ems\.com\.cn/mailAd$ - reject
+(?i)^https://hdgateway\.zto\.com/(?:getApolloConfig|track|getAdInfo|listJumperShow) - reject
+(?i)^https://fscdn\.zto\.com/fs1 - reject
+(?i)^https://aag\.enmonster\.com/apa/index/advert/skin - reject
+(?i)^https://ad\.xiaotucc\.com/advert - reject
+(?i)^https://api-marketing\.zhinengxiyifang\.cn/api/v2/cloudcode/wechat/bid - reject
+(?i)^https://api\.pinduoduo\.com/api/ktt_gateway/activity/feeds/personal_home_page/ - reject
+(?i)^https://api\.szbgcx\.cn/account/adv/ - reject
+(?i)^https://webapi\.qmai\.cn/web/catering/advertising/ - reject-dict
+(?i)^https://images\.qmai\.cn/s214925/2023 - reject-dict
+(?i)^https://webchatapp\.fcbox\.com/(?:fcboxactivityweb/api/v2/clientPage/modulesAggregated\?|fcboxactivityweb/api/v2/clientPage/getHomeLiveInfo$|post/suggestion/query$|fcboxactivityweb/marketingEntrance/v2/infoWithItems$|fcboxactivityweb/marketingEntrance/info$) - reject-dict
+(?i)^https://dsp\.fcbox\.com/adSearch/ - reject-dict
+(?i)^https://res\.pizzahut\.com\.cn/CRM - reject-dict
+(?i)^https://api\.mcd\.cn/bff/portal/home/hotActivity - reject-dict
+(?i)^https://3pp\.starbucks\.com\.cn/wxmem/(?:popup|index/banner|index/global) - reject-dict
+(?i)^https://wechat-api\.i-xiaoma\.com\.cn/app/v1/bus/wechat/content - reject-dict
+(?i)^https://apiproxy\.zuche\.com/resource/carrctapi/home/(?:marketing|page/advertising) - reject-dict
+(?i)^https://miniprogram\.ishansong\.com/cms/faq/query - reject-dict
+(?i)^https://ads\.ishansong\.com/advert - reject-dict
+(?i)^https://minicap\.caocaokeji\.cn/advert-bss/pullAdvert - reject-dict
+(?i)^https://r2\.gzyct\.com/qrcode/advert - reject-dict
+(?i)^https://api\.hellobike\.com/api\?adx - reject-dict
+(?i)^https://api\.kuaidihelp\.com/g_order_core/v2/mina/User/getBannerList - reject-dict
+(?i)^https://wxproj\.seeyouyima\.com/data/today_tips - reject-dict
+(?i)^https://suyun-guest\.daojia\.com/api/kuaigou/banjia/review - reject-dict
+(?i)^https://ne\.gdsz\.sinopec\.com/gateway/api/omp/mt/appAdvertising - reject-dict
+(?i)^https://qapi\.huolala\.cn/(?:ads|home_new_user|get_service_list) - reject-dict
+(?i)^https://appuser-static\.huolala\.cn/imgs - reject-dict
+(?i)^https://apis\.alenable\.com/(?:mall/v1/api/mall/skin/user/get|ycx/v1/api/adPut) - reject-dict
+(?i)^https://dock\.tenchii\.com/DockCard/api/mini/card/list - reject-dict
+(?i)^https://customer-app\.sto\.cn/api/app/banner/banner - reject-dict
+(?i)^https://sto-customer-app\.oss-cn-shanghai\.aliyuncs\.com/images - reject-dict
+(?i)^https://supplier-api\.imdada\.cn/fe/public/ad/spot\?forwardServiceName=growth-activity - reject-dict
+(?i)^https://mobile-api\.imlaidian\.com/api/args - reject-dict
+(?i)^https://wxs-weixin\.sd\.zhumanggroup\.com/api/v2/ad - reject-dict
+(?i)^https://s\.jiediankeji\.com/adv - reject-dict
+(?i)^https://file\.dian\.so/c/leto - reject-dict
+(?i)^https://api\.songguo7\.com/(?:\w{3})?mp/v2/misc/(?:toast|user_operate_info|unlock_without_order|unlock_operate_info) - reject-dict
+(?i)^https://tm-api\.pin-dao\.cn/home/api/(?:index/activeConfig/v2|resource/config/homeBannerNodes) - reject-dict
+(?i)^https://api-fouth-mem\.huazhu\.com/api/rights/bannerList - reject-dict
+(?i)^https://wxapp\.bestwehotel\.com/gw3/app-mini/trip-hotel-banner/activity/getActivityInfo - reject-dict
+(?i)^https://wx\.bthhotels\.com/miniapp/weixin/v1/home/index_banner - reject-dict
+(?i)^https://app\.homeinns\.com/api/(?:v6/indexs|v5/local|v5/index) - reject-dict
+(?i)^https://mxsa\.mxbc\.net/api/v1/adinfo/adplace/query - reject-dict
+(?i)^https://htwkop\.xiaojukeji\.com/gateway\?api=(?:cms\.htw\.delivery|hm\.fa\.combineHomepageInfo|hm\.fa\.mallRecommend) - reject-dict
+(?i)^https://lawsonapi\.yorentown\.com/area/sh-lawson/app/v1/mina/systemSetting - reject-dict
+(?i)^https://plt\.yorentown\.com/pltapp/v1/banner - reject-dict
+(?i)^https://member\.lxjchina\.com\.cn/mini-server/home/page/banner - reject-dict
+(?i)^https://cbd-gateway-service-applets\.hualala\.com/arch/api/banner/QueryBannerImgList - reject-dict
+(?i)^https://alittle-tea\.oss-cn-shanghai\.aliyuncs\.com/images/platform/alittle - reject-dict
+(?i)^https://api\.prod\.dj\.mstand\.cn/scrm/app/mdm/index/listAdv\?types - reject-dict
+(?i)^https://gw-passenger-wap\.01zhuanche\.com/gw-passenger-wap/zhuanche-passenger-token/commonSkipToken/common/getAdList - reject-dict
+(?i)^https://www\.deppon\.com/gwapi/memberService/eco/member/grade/commonInterface - reject-dict
+(?i)^https://passengerapi\.saicmobility\.com/(?:ad/requestAd|pay/v1/queryOpenedCouponPackages) - reject-dict
+(?i)^https://passenger\.t3go\.cn/passenger-activity-api/notoken/api/v1/resource/getSource - reject-dict
+(?i)^https://m\.ctrip\.com/restapi/soa2/(?:13916/tripAds|12673/queryWeChatHotEvent) - reject-dict
+(?i)^https://wx\.maoyan\.com/maoyansh/(?:api/mobile/(?:hotMatchList|eSportsIps)|myshow/ajax/(?:movie/wonderShow|performances/calendar/0|performances/rob/main|celebrityBasicList/query|recommend/performances|ad/detail)) - reject-dict
+(?i)^https://vod-movie\.maoyan\.com/vod/video/onlineMovies\.json - reject-dict
+(?i)^https://api\.maoyan\.com/sns/common/feed/channel/v2/list\.json - reject-dict
+(?i)^https://mkt-gateway\.tuhu\.cn/mkt-scene-marketing-service/api/scene/queryScheme - reject-dict
+(?i)^https://api\.hengdianfilm\.com//cinema/queryAvailableBannerInfo/(?:2|4)\?cid= - reject-dict
+(?i)^https://tbgapplet\.carlsberg\.asia/tuborg/banner/(?:loading|index) - reject-dict
+(?i)^https://ucmp\.sf-express\.com/proxy/(?:operation-platform/info-flow-adver/query|esgcempcore/memberGoods/pointMallService/goodsList) - reject-dict
+(?i)^https://as\.xiaojukeji\.com/ep/as/conf\?ns=daijia-front&name= - reject-dict
+(?i)^https://daijia\.kuaidadi\.com/gateway\?api=prado\.cms\.delivery\.batch&apiVe - reject-dict
+(?i)^https://wx\.online-cmcc\.cn/contactpoint/customer/api/list\? - reject-dict
+(?i)^https://wx\.10086\.cn/qwhdhub/activity/info - reject-dict
+
+[MITM]
+hostname = %APPEND% webapi.qmai.cn, flow.dmall.com, api.yonghuivip.com, activity.yonghuivip.com, sauron-report.yonghuivip.com, ump.ems.com.cn, hdgateway.zto.com, fscdn.zto.com, aag.enmonster.com, ad.xiaotucc.com, api-marketing.zhinengxiyifang.cn, api.pinduoduo.com, api.szbgcx.cn, images.qmai.cn, webchatapp.fcbox.com, dsp.fcbox.com, res.pizzahut.com.cn, api.mcd.cn, 3pp.starbucks.com.cn, wechat-api.i-xiaoma.com.cn, apiproxy.zuche.com, miniprogram.ishansong.com, ads.ishansong.com, minicap.caocaokeji.cn, r2.gzyct.com, api.hellobike.com, api.kuaidihelp.com, wxproj.seeyouyima.com, suyun-guest.daojia.com, ne.gdsz.sinopec.com, qapi.huolala.cn, appuser-static.huolala.cn, apis.alenable.com, dock.tenchii.com, customer-app.sto.cn, sto-customer-app.oss-cn-shanghai.aliyuncs.com, supplier-api.imdada.cn, mobile-api.imlaidian.com, wxs-weixin.sd.zhumanggroup.com, s.jiediankeji.com, file.dian.so, api.songguo7.com, tm-api.pin-dao.cn, api-fouth-mem.huazhu.com, wxapp.bestwehotel.com, wx.bthhotels.com, app.homeinns.com, mxsa.mxbc.net, htwkop.xiaojukeji.com, lawsonapi.yorentown.com, plt.yorentown.com, member.lxjchina.com.cn, cbd-gateway-service-applets.hualala.com, alittle-tea.oss-cn-shanghai.aliyuncs.com, api.prod.dj.mstand.cn, gw-passenger-wap.01zhuanche.com, www.deppon.com, passengerapi.saicmobility.com, passenger.t3go.cn, m.ctrip.com, wx.maoyan.com, vod-movie.maoyan.com, api.maoyan.com, mkt-gateway.tuhu.cn, api.hengdianfilm.com, tbgapplet.carlsberg.asia, ucmp.sf-express.com, as.xiaojukeji.com, daijia.kuaidadi.com, wx.online-cmcc.cn, wx.10086.cn

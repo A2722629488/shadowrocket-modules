@@ -1,0 +1,19 @@
+#!name=微信小程序广告过滤干净版
+#!desc=只拦广告域名 无脚本 无MITM 不解密银行支付 只做静态检查 未在手机实测
+#!category=去广告
+#!author=Alice
+#!version=1.0.0
+
+[Rule]
+# 微信广告素材域名
+DOMAIN,wxsnsdy.wxs.qq.com,REJECT
+DOMAIN,wxsmsdy.video.qq.com,REJECT
+DOMAIN,wxsnsdythumb.wxs.qq.com,REJECT
+# 小程序广告域名
+DOMAIN,ads-shopping.shouqianba.com,REJECT
+DOMAIN,ad.maoyan.com,REJECT
+DOMAIN,e.jparking.cn,REJECT
+DOMAIN,dsp.fcbox.com,REJECT
+DOMAIN,ads.ishansong.com,REJECT
+DOMAIN,ad.xiaotucc.com,REJECT
+DOMAIN,aag.enmonster.com,REJECT
